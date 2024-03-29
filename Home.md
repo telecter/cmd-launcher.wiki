@@ -61,7 +61,7 @@ for (const asset of Object.values(assetData) {
 ```
 
 ### Downloading Client
-Finally, you need to actually download the Minecraft client, which you can do `download` function of `util.ts`. The client download URL is at the `downloads.client.url` field in your `versionData`. Instead of putting the client in your root directory, you should put it in an instance directory for your Minecraft instance.
+Now, you need to actually download the Minecraft client, which you can do using the `download` function of `util.ts`. The client download URL is at the `downloads.client.url` field in your `versionData`. Instead of putting the client in your root directory, you should put it in an instance directory for your Minecraft instance.
 ```javascript
 import { download } from "./util.ts"
 await download(versionData.downloads.client.url, `${instanceDir}/client.jar`);
