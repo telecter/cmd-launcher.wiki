@@ -6,6 +6,7 @@
 - `api.ts` - Interface to Mojang API (assets, libraries, game args)  
 - `auth.ts` - Microsoft and Xbox authentication 
 - `fabric.ts` - Fabric Meta API to download Fabric libraries
+- `types.ts` - Types
 - `util.ts` - Collection of utilities
 
 ---
